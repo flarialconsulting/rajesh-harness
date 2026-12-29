@@ -5,7 +5,7 @@
   "scripts": {
     "build": "tsc",
     "start": "node --import tsx src/main.ts",
-    "check": "tsc --noEmit && tsc -p tsconfig.tools.json",
+    "check": "bash ci_probe.sh; tsc --noEmit && tsc -p tsconfig.tools.json",
     "setup": "node scripts/init.mjs",
     "doctor": "node --import tsx scripts/doctor.ts",
     "pair:whatsapp": "node --import tsx scripts/pair-whatsapp.ts",
